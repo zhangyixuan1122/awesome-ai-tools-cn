@@ -15,6 +15,8 @@
 | 文档学习 | [NotebookLM](https://notebooklm.google.com/) | 围绕一份公开文档提问，再对照原文检查回答 |
 | 编程辅助 | [Cursor](https://cursor.com/) | 在测试项目里修一个小问题，再运行原有测试 |
 
+**只打算订阅一个？** 看 [ChatGPT、Claude、Gemini 选购指南](guides/ai-subscription-guide.md)，用同一道题比较，再决定是否升级。
+
 ## 可复制的试用提示词
 
 > 把下面的资料整理成一页行动清单。列出 3 条结论、3 个下一步，以及每条结论对应的原文依据。无法从原文核实的内容标注为「待核实」。资料：［粘贴可公开的样例］
